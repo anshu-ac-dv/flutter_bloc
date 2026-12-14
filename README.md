@@ -270,10 +270,6 @@ void main() {
 
 ---
 
-## 🤝 Contributing
-
-Contributions, issues, and feature requests are welcome!
-
 ### How to Contribute
 
 1. **Fork** the repository

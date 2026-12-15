@@ -303,13 +303,6 @@ This project is licensed under the **MIT License** — see the [LICENSE](LICENSE
 
 <div align="center">
 
-## 👨‍💻 Author
-
-**Anshu** · Senior Flutter Developer
-
-[![GitHub](https://img.shields.io/badge/GitHub-@anshu--ac--dv-181717?style=for-the-badge&logo=github)](https://github.com/anshu-ac-dv)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-anshu--ac--dv-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/anshu-ac-dv)
-
 ---
 
 ### ⭐ Show Your Support
